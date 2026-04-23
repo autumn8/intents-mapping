@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "intents-rn",
+    "slug": "intents-rn",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.example.intentsrn" },
+    "android": { "package": "com.example.intentsrn" },
+    "plugins": ["onnxruntime-react-native"]
+  }
+}

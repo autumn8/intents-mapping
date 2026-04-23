@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+models/
+artefacts/bundle.json
+.pytest_cache/
+.DS_Store

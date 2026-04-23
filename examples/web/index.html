@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>intents-mapping — web demo</title>
+    <style>
+      :root { color-scheme: light dark; }
+      body {
+        font-family: system-ui, -apple-system, sans-serif;
+        max-width: 680px;
+        margin: 2rem auto;
+        padding: 0 1rem;
+        line-height: 1.5;
+      }
+      h1 { font-size: 1.4rem; margin-bottom: 0.25rem; }
+      p.sub { color: #888; margin-top: 0; }
+      #status { font-size: 0.9rem; color: #888; margin: 0.5rem 0; }
+      textarea {
+        width: 100%; box-sizing: border-box;
+        font: inherit; padding: 0.6rem; border-radius: 6px;
+        border: 1px solid #aaa; resize: vertical;
+      }
+      button {
+        font: inherit; padding: 0.5rem 1rem; margin-top: 0.5rem;
+        border-radius: 6px; border: 1px solid #aaa; cursor: pointer;
+      }
+      button:disabled { opacity: 0.5; cursor: wait; }
+      pre {
+        background: rgba(127, 127, 127, 0.1);
+        padding: 0.8rem; border-radius: 6px;
+        overflow-x: auto; font-size: 0.85rem;
+      }
+      .examples { font-size: 0.85rem; }
+      .examples code { cursor: pointer; padding: 1px 4px; border-radius: 4px; }
+      .examples code:hover { background: rgba(127, 127, 127, 0.2); }
+    </style>
+  </head>
+  <body>
+    <h1>Tapioca Payment Intents</h1> 
+
+    <p id="status">Loading model…</p>
+
+    <textarea id="input" rows="2" placeholder="Pay Bob R10"></textarea>
+    <div>
+      <button id="submit" disabled>Classify</button>
+    </div>
+
+    <p class="examples">
+      Try:
+      <code>Pay Bob R10</code>
+      <code>Swap R1 worth of USDC for btc</code>
+      <code>Get Bob's address</code>
+      <code>Send mom R10 worth of USDC</code>
+    </p>
+
+    <pre id="output">{}</pre>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -35,6 +35,10 @@ export async function warmup(onProgress) {
   await loadEngine(onProgress);
 }
 
+export function getBundle() {
+  return state?.bundle ?? null;
+}
+
 export async function infer(text) {
   const t0 = performance.now();
   const { bundle, extractor, extractSlots } = await loadEngine();

@@ -26,6 +26,15 @@
         border-radius: 6px; border: 1px solid #aaa; cursor: pointer;
       }
       button:disabled { opacity: 0.5; cursor: wait; }
+      .row { display: flex; gap: 0.5rem; align-items: center; margin-top: 0.5rem; }
+      #mic.listening {
+        background: #d63b3b; color: white; border-color: #d63b3b;
+        animation: pulse 1.2s ease-in-out infinite;
+      }
+      @keyframes pulse {
+        0%, 100% { box-shadow: 0 0 0 0 rgba(214, 59, 59, 0.55); }
+        50%      { box-shadow: 0 0 0 8px rgba(214, 59, 59, 0); }
+      }
       pre {
         background: rgba(127, 127, 127, 0.1);
         padding: 0.8rem; border-radius: 6px;
@@ -41,9 +50,10 @@
 
     <p id="status">Loading model…</p>
 
-    <textarea id="input" rows="2" placeholder="Pay Bob R10"></textarea>
-    <div>
+    <textarea id="input" rows="2" placeholder="Pay Bob R10 — or tap the mic"></textarea>
+    <div class="row">
       <button id="submit" disabled>Classify</button>
+      <button id="mic" disabled title="Hold to speak, tap again to stop">🎤 Speak</button>
     </div>
 
     <p class="examples">
